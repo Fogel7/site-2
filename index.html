@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Star Wars: Jedi or Sith</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Rajdhani:wght@400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+
+  <header id="site-header"></header>
+
+  <main class="page-content">
+
+    <!-- Hero: the two sides facing each other -->
+    <section class="section">
+      <div class="hero-split">
+        <div class="hero-half hero-half--jedi">
+          <span class="eyebrow">האור</span>
+          <h2>מסדר ה-Jedi</h2>
+          <p>שומרי שלום עתיקים המאמינים באיזון, בשליטה עצמית ובשירות לכלל.</p>
+        </div>
+        <div class="hero-half hero-half--sith">
+          <span class="eyebrow">החושך</span>
+          <h2>מסדר ה-Sith</h2>
+          <p>אדונים אפלים השואפים לעוצמה אישית ללא גבולות, תחת כלל השניים.</p>
+        </div>
+        <div class="hero-divider" aria-hidden="true"></div>
+      </div>
+      <div class="hero-cta">
+        <a href="quiz.html" class="btn btn-gold">גלו לאיזה צד אתם שייכים ←</a>
+      </div>
+    </section>
+
+    <!-- Comparison table -->
+    <section class="section">
+      <span class="eyebrow">השוואה</span>
+      <h2>שני הצדדים של הכוח</h2>
+      <p class="lead">לפני שתחליטו, הכירו את ההבדלים המרכזיים בין שני המסדרים.</p>
+
+      <div class="table-wrapper">
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th>קטגוריה</th>
+              <th class="col-jedi">Jedi</th>
+              <th class="col-sith">Sith</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>מבוסס על</td>
+              <td class="col-jedi">אור, איזון ושירות</td>
+              <td class="col-sith">תשוקה, שליטה ועוצמה אישית</td>
+            </tr>
+            <tr>
+              <td>מבנה המסדר</td>
+              <td class="col-jedi">מסדר גדול של אבירים ומאסטרים</td>
+              <td class="col-sith">"כלל השניים" — תמיד אדון ושוליה בלבד</td>
+            </tr>
+            <tr>
+              <td>נשק אופייני</td>
+              <td class="col-jedi">חרב לייזר כחולה / ירוקה</td>
+              <td class="col-sith">חרב לייזר אדומה</td>
+            </tr>
+            <tr>
+              <td>גישה לכוח</td>
+              <td class="col-jedi">שליטה עצמית ומשמעת</td>
+              <td class="col-sith">רגש בלתי מרוסן ותשוקה</td>
+            </tr>
+            <tr>
+              <td>מטרה עליונה</td>
+              <td class="col-jedi">שמירה על שלום ואיזון בגלקסיה</td>
+              <td class="col-sith">שליטה ועוצמה ללא גבולות</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Faction cards -->
+    <section class="section">
+      <div class="faction-cards">
+        <article class="faction-card faction-card--jedi">
+          <h3>⚔ מסדר ה-Jedi</h3>
+          <p>
+            מסדר עתיק של שומרי שלום הפועל אלפי שנים בגלקסיה. הג׳דיי מאמינים בכוח
+            כישות מאחדת, ושואפים לשמור על איזון, שלום וצדק תוך שליטה מוחלטת ברגשותיהם.
+          </p>
+          <div class="trait-tags">
+            <span class="trait-tag">סבלנות</span>
+            <span class="trait-tag">שליטה עצמית</span>
+            <span class="trait-tag">חוסר אנוכיות</span>
+            <span class="trait-tag">חיבור לכוח</span>
+          </div>
+          <a href="quiz.html" class="btn btn-jedi">עברו לחידון וגלו אם אתם Jedi</a>
+        </article>
+
+        <article class="faction-card faction-card--sith">
+          <h3>⚔ מסדר ה-Sith</h3>
+          <p>
+            מסדר אפל ועתיק המאמין בכוחו של הצד האפל. הסית׳ שואפים לעוצמה אישית
+            ולשליטה מוחלטת, ופועלים תחת "כלל השניים" — תמיד אדון אחד ושוליה אחד בלבד.
+          </p>
+          <div class="trait-tags">
+            <span class="trait-tag">שאפתנות</span>
+            <span class="trait-tag">תשוקה</span>
+            <span class="trait-tag">כוח</span>
+            <span class="trait-tag">ערמומיות</span>
+          </div>
+          <a href="quiz.html" class="btn btn-sith">עברו לחידון וגלו אם אתם Sith</a>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
